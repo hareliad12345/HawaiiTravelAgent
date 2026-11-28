@@ -23,6 +23,7 @@
 - בוטלו: OK Farms (מלא), Aloha Adventure Farms (תיירותי, $84), Kaʻū Coffee Mill, Puʻuhonua, Papakōlea, לואו (נוטים לוותר).
 
 ## לבדוק
+- ✅ מ-28.11: לסוכן יש גישה ל-NWS (api.weather.gov) דרך סביבת HawaiiTravelAgent. MKWC עדיין לא נגיש (שגיאת TLS) – המשתמש שולח צילום מסך.
 - מזג אוויר: forecast.weather.gov → Hourly Weather Graph (Sky Cover, Relative Humidity) · פסגות: mkwc.ifa.hawaii.edu · לוויין: weather.gov/hfo/satellite.
 - גלים: hawaiibeachsafety.com · NWS Surf Forecast.
 - Haleakalā: nps.gov/hale/planyourvisit/conditions.htm
