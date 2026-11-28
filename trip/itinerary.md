@@ -34,6 +34,7 @@
 
 ### א' 29.11 — Hilo → Hāmākua → Kohala → Kona
 - ⚠️ 27.11: High Surf Warning לחופי Big Island North/East (עד 18:00, Honoliʻi 5–7 ft). לבדוק שוב ב-28 בערב – בגלים גבוהים לא נכנסים למים ב-Pololū ולא עומדים על סלעים ליד קו המים.
+- 🌦️ NWS (28.11): Waipiʻo/Pololū – ממטרים פזורים ~40%, מעונן חלקית; Hāpuna – שמשי; Keauhou (מנטות) – בהיר, רוח ~5 mph. פסגה – ~20% עננים גבוהים, בלי ערפל.
 - 8:00 → **Waipiʻo Lookout** + Tex malasadas (Honokaʻa) → Waimea צהריים → Kohala Mtn Rd → **Pololū Valley – ירידה לחוף** + Hāwī → **שקיעה Hāpuna** → Kona.
 - אופציה: Big Island Farms (ליד Honokaʻa) ⚠️ לבדוק סיורים.
 - ערב: **מנטות 21:00** – ❓ פתוח.
