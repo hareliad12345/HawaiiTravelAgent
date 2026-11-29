@@ -32,13 +32,15 @@
 - ~13:45 ⛽ דלק → **Kaumana Caves** (פנס, נעליים סגורות) → **Puʻu Huluhulu – Saddle Rd** (התאקלמות) → **15:30 מפגש סיור Mauna Kea** (שקיעה + כוכבים). ביגוד חם מאוד. חזרה ל-Hilo לאט.
 - מזג אוויר (MKWC, הונפק 25.11 17:00): שבת בהיר, 0–20% עננות, ערפל/משקעים 0%, רוח SW 20–35 mph, ~9°C ב-14:00 ונמוך משמעותית אחרי שקיעה. שקיעה 17:51, חושך מלא 18:59, ירח עולה 22:15 (69%) → חלון כוכבים חשוך ~19:00–22:00. סיכון: לחות טרופית מחצות שבת → ראשון גרוע יותר (מאשר ביטול 29). לבדוק עדכון MKWC ב-27 ב-10:00.
 
-### א' 29.11 — Hilo → Hāmākua → Kohala → Kona (מעודכן 28.11 בערב)
+### א' 29.11 — Hilo → Hāmākua → Kohala → Kona (מעודכן 29.11)
+- עדכונים מהיום: סיור Hog Heaven ב-11 – לא עושים. קפה: Waimea Coffee Company / Kohala Coffee Mill (Hāwī). Pololū – לאמא רק התצפית (גב). אחה"צ: Mauna Kea Beach (שנורקל+צבים) או Beach 69; שקיעה Mauna Kea Beach / Kua Bay. Kiholo → ב' 30.11 בבוקר.
 - 🌦️ NWS: צד הרוח – חלקית שמשי, ממטרים פזורים; צד מערבי – שמשי, רוח קלה. גלים: צפון/מזרח 6–8 ft (בירידה) → Pololū בלי כניסה למים; מערב 2–4 ft → חופים מערביים בסדר.
 - דירוג (1–5): Pololū 5 · Waipiʻo Lookout 4 · Kohala Mtn Rd 4 · Kiholo Bay 4.5 (צבים + Queen's Bath) · Mauna Kea Beach / Hāpuna 4 (⚠️ Hāpuna: דף DLNR מסומן "temporarily closed", מערכת אגרות חדשה 2026 – לבדוק) · Kua Bay 4 · Tex malasadas 3 · Hāwī 3 · Mahukona 2.5 · Mac Nut Factory 2.5 · Laupāhoehoe 2.5 · Waimea 2 · Kalopa 2 · Puʻukoholā/Lapakahi/פסל קמהמהה 1–2 (אתרים עתיקים)
 - זמנים: 8:00 Hilo → 9:00 Waipiʻo + Tex → Waimea → Kohala Mtn Rd → ~11:45 Hāwī (קפה/צהריים) → 12:30–14:00 Pololū → חוף מערבי (Mauna Kea Beach / Hāpuna) או Kiholo → שקיעה 17:40 → Kona.
 - Pololū: פתוח לפי מדריך מאוקטובר; stewards 8:00–16:00; אין שירותים/מים/קליטה; שביל בוצי אחרי ממטרים.
 
-### ב' 30.11 — Kona → טיסה 19:00 (בשדה 17:30)
+### ב' 30.11 — Kona → טיסה 19:00 (בשדה 17:30) ❓ שוקלים Mokulele 7:50 (טיסת נוף)
+- בוקר: **Kiholo Bay** (צבים + Queen's Bath, הליכה מישורית).
 - **☕🍍 Kuaiwi Farm** (Captain Cook) – חווה משפחתית אורגנית, קפה + קקאו + פירות (~2 ש') – להזמין.
 - שנורקל/חוף: Kahaluʻu / Two Step / Kua Bay.
 
