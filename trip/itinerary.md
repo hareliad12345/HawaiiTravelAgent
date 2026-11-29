@@ -45,9 +45,9 @@
 ## Maui
 - **ב' 30.11 ערב**: נחיתה OGG → Paia/Haiku.
 - **ג' 1.12 – Road to Hāna (יום אחד)**: 6:30 ישר ל-Kīpahulu → **Pīpīwai** (באניאן + במבוק + מפל 122 מ') → Hāmoa → Hāna Farms → **Waiʻānapanapa (הזמנה עד 30.11)** → Keʻanae (אקליפטוס הקשת) → Paia.
-- **ד' 2.12 – Upcountry → Wailea**: 🚁 אופציה הליקופטר West Maui & Molokaʻi בבוקר (Air Maui doors-off) → Makawao → Grandma's Coffee → **MauiWine – יין אננס** → צ'ק-אין Wailea → שקיעה Big Beach.
-- **ה' 3.12 – Haleakalā**: זריחה (כרטיס) או שקיעה (בלי) + Sliding Sands חלקי + Pa Kaʻoao + Leleiwi + Halemauʻu לתצפית.
+- **ד' 2.12 – Upcountry → Wailea**: 🐢 אחה"צ: **Ulua / Mokapu** ברגל מהמריוט (שנורקל + צבים לפעמים) או Big Beach לשקיעה.  🚁 אופציה הליקופטר West Maui & Molokaʻi בבוקר (Air Maui doors-off) → Makawao → Grandma's Coffee → **MauiWine – יין אננס** → צ'ק-אין Wailea → שקיעה Big Beach.
+- **ה' 3.12 – Haleakalā**: 🐢 בוקר: **Maluaka ("Turtle Town" מהחוף, Makena, 10 דק')** – שנורקל עם צבים כשהמים רגועים; אחה"צ לפסגה לשקיעה + כוכבים (כביש סלול).  זריחה (כרטיס) או שקיעה (בלי) + Sliding Sands חלקי + Pa Kaʻoao + Leleiwi + Halemauʻu לתצפית.
 - **ו' 4.12**: Molokini בבוקר → (ʻĪao – לא חובה) → **Wailuku First Friday 18:00–21:00** (מוזיקה והולה) → Napili.
-- **ש' 5.12 – West Maui**: Waiheʻe Ridge 7:00 (אם יבש) → Kahakuloa + Julia's banana bread → Nakalele → Honolua lookout → Kapalua Coastal Trail → Napili Bay. לואו – נוטים לוותר.
-- **א' 6.12** (טיסה 20:00, בשדה 17:30): גיבוי הליקופטר / שנורקל Black Rock / Hoʻokipa צבים.
+- **ש' 5.12 – West Maui**: 🐢 **Napili Bay** (צבים, חול רך, ברגל) / **Black Rock** (שנורקל + צבים).  Waiheʻe Ridge 7:00 (אם יבש) → Kahakuloa + Julia's banana bread → Nakalele → Honolua lookout → Kapalua Coastal Trail → Napili Bay. לואו – נוטים לוותר.
+- **א' 6.12** (טיסה 20:00, בשדה 17:30): 🐢 בוקר: Kapalua Bay / Black Rock / Napili Bay.  גיבוי הליקופטר / שנורקל Black Rock / Hoʻokipa צבים.
 - **Waiheʻe – יום "צף"**: לשבץ ביום היבש ביותר (1.12 / 5.12 / 6.12) לפי תחזית ב-29.11 בערב.
