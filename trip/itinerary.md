@@ -44,12 +44,22 @@
 - **☕🍍 Kuaiwi Farm** (Captain Cook) – חווה משפחתית אורגנית, קפה + קקאו + פירות (~2 ש') – להזמין.
 - שנורקל/חוף: Kahaluʻu / Two Step / Kua Bay.
 
-## Maui
-- **ב' 30.11 ערב**: נחיתה OGG → Paia/Haiku.
-- **ג' 1.12 – Road to Hāna (יום אחד)**: 6:30 ישר ל-Kīpahulu → **Pīpīwai** (באניאן + במבוק + מפל 122 מ') → Hāmoa → Hāna Farms → **Waiʻānapanapa (הזמנה עד 30.11)** → Keʻanae (אקליפטוס הקשת) → Paia.
-- **ד' 2.12 – Upcountry → Wailea**: 🐢 אחה"צ: **Ulua / Mokapu** ברגל מהמריוט (שנורקל + צבים לפעמים) או Big Beach לשקיעה.  🚁 אופציה הליקופטר West Maui & Molokaʻi בבוקר (Air Maui doors-off) → Makawao → Grandma's Coffee → **MauiWine – יין אננס** → צ'ק-אין Wailea → שקיעה Big Beach.
-- **ה' 3.12 – Haleakalā**: 🐢 בוקר: **Maluaka ("Turtle Town" מהחוף, Makena, 10 דק')** – שנורקל עם צבים כשהמים רגועים; אחה"צ לפסגה לשקיעה + כוכבים (כביש סלול).  זריחה (כרטיס) או שקיעה (בלי) + Sliding Sands חלקי + Pa Kaʻoao + Leleiwi + Halemauʻu לתצפית.
-- **ו' 4.12**: Molokini בבוקר → (ʻĪao – לא חובה) → **Wailuku First Friday 18:00–21:00** (מוזיקה והולה) → Napili.
-- **ש' 5.12 – West Maui**: 🐢 **Napili Bay** (צבים, חול רך, ברגל) / **Black Rock** (שנורקל + צבים).  Waiheʻe Ridge 7:00 (אם יבש) → Kahakuloa + Julia's banana bread → Nakalele → Honolua lookout → Kapalua Coastal Trail → Napili Bay. לואו – נוטים לוותר.
-- **א' 6.12** (טיסה 20:00, בשדה 17:30): 🐢 בוקר: Kapalua Bay / Black Rock / Napili Bay.  גיבוי הליקופטר / שנורקל Black Rock / Hoʻokipa צבים.
-- **Waiheʻe – יום "צף"**: לשבץ ביום היבש ביותר (1.12 / 5.12 / 6.12) לפי תחזית ב-29.11 בערב.
+## Maui (מעודכן 29.11 – לסשן מאווי)
+> ⚠️ פתוח: תאריכי המריוט – מוזמן 2–3.12 (לילות); נשקל להעביר ל-1–3.12. הוחלט: **לשמור רכב ולשלם חניה** (מוניות חוסכות רק ~$35–85; אין חניית לילה חינם ב-Wailea). אופציה: חניה ברחוב ב-Kihei + Uber הלוך-חזור (~חיסכון $40–60) רק אם לא משתמשים ברכב ביומיים במריוט.
+> ⚠️ טיסה KOA→OGG: מוזמנת 30.11 19:00; נשקלת **Mokulele 7:50** (Cessna Caravan, חלון לכל אחד, "כמו טיסת נוף" בבוקר בהיר; חסרונות: אמינות, שקילת נוסעים, מטוס קטן לגב, מאבדים בוקר בקונה).
+
+| לילות | איפה | סטטוס |
+|---|---|---|
+| 30.11–1.12 | Paia/Haiku או Kahului/Wailuku/Kihei | ❌ |
+| 2–3.12 | Marriott Wailea (חניה ~$42–47/יום; לשאול אם כלולה ב-resort fee) | ✅ |
+| 4–5.12 | Napili / Kahana | ❌ |
+
+- **ב' 30.11**: נחיתה OGG ערב → לינה.
+- **ג' 1.12 – Road to Hāna (יום אחד, יום חול)**: 6:30 ישר ל-Kīpahulu → **Pīpīwai** (2–3 ש', באניאן + יער במבוק + מפל Waimoku 122 מ' – "המפל המתקן" אחרי Akaka) → Hāmoa → Hāna Farms → **Waiʻānapanapa** (חול שחור + מערות לבה עם מים מתוקים + קשת לבה + שביל חוף; $5/אדם+$10 רכב; **הזמנה עד 30.11**; 13:00–14:00) → Keʻanae (**אקליפטוס הקשת**) → Twin Falls (בריכות) → לינה. ⚠️ גלים בחוף הצפוני.
+- **ד' 2.12 – Upcountry → Wailea**: 🚁 אופציה: הליקופטר **Air Maui doors-off** West Maui & Molokaʻi (~$420–560 לאדם, בוקר; גיבוי 6.12; הוערך 3.5/5 – לא חובה). → Makawao → Grandma's Coffee (Keokea) → **MauiWine – יין אננס** (ʻUlupalakua) → Surfing Goat Dairy → צ'ק-אין Wailea → 🐢 **Ulua / Mokapu** ברגל / שקיעה Big Beach.
+- **ה' 3.12 – Haleakalā**: 🐢 בוקר **Maluaka ("Turtle Town" מהחוף)** → אחה"צ לפסגה (**כביש סלול כולו** – טוב לגב; $30 לרכב 3 ימים) → **שקיעה מעל העננים** (בלי הזמנה) + **כוכבים** (ירח עולה אחרי חצות מ-1.12 → שמיים חשוכים). הליכות קצרות: Pa Kaʻoao, Leleiwi, Sliding Sands חלקי. ⚠️ מזג אוויר – MKWC הראה החמרה סביב 1–2.12, לבדוק.
+- **ו' 4.12**: Molokini + Turtle Town בבוקר (Māʻalaea) → (ʻĪao – 3/5, לא חובה) → **Wailuku First Friday 18:00–21:00** (מוזיקה הוואית חיה + הולה, חינם) → Napili.
+- **ש' 5.12 – West Maui**: Waiheʻe Ridge 7:00 (אם יבש; 2.5–3 ש'; לא לגב רגיש) → Kahakuloa + Julia's banana bread → Nakalele → Honolua lookout → 🐢 **Napili Bay / Black Rock**. ערב: 🔭 **Hyatt "Tour of the Stars"** (Kaʻanapali, ~$30–40 לאדם, 20:00/21:00 – לאמת).
+- **א' 6.12** (טיסה 20:00, בשדה 17:30): 🐢 Kapalua Bay / Black Rock / Napili → Paia + **Hoʻokipa** (צבים על החול) → OGG.
+- **Waiheʻe – יום "צף"**: לשבץ ביום היבש ביותר לפי תחזית.
+- **הזדמנויות**: 🐋 לווייתנים (תחילת עונה); 🌊 Peʻahi (Jaws) אם יש סוול ענק; 🍍 טעימות פירות בשווקים/דוכנים.
