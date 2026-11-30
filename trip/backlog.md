@@ -79,3 +79,7 @@
 - Napili (4–5.12): ⭐ Napili Bay – צבים במפרץ, חול; Black Rock (Kaʻanapali) – שנורקל + צבים; Kapalua Bay – רגוע.
 - Olowalu (mile marker 14) – שונית רחבה, צבים.
 - Hoʻokipa (Paia) – צבים על החול אחה"צ, בלי שנורקל.
+
+## ארוחות ערב – Wailea/Kihei (29.11, לא אומת שעות/סטטוס)
+- Kihei (10–15 דק' מהמריוט): Nalu's South Shore Grill (Azeka, קז'ואל) · Coconut's Fish Cafe (Azeka, 1279 S Kihei Rd; ביקורת 1/2026 על מנות קטנות) · Three's Bar & Grill (ישיבה, פיוז'ן) · Foodland Kihei (פוקה/אוכל חם – זול).
+- Wailea מחוץ למלונות: Monkeypod Kitchen (Wailea Gateway, יקר יותר).
