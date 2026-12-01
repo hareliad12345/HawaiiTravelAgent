@@ -91,3 +91,4 @@
 - להימנע: צפון Kihei/Sugar Beach (רוח אחה"צ, אין מה ללכת), מעל Piʻilani Hwy, Maui Meadows.
 - דגשים: AC ביחידה הספציפית · יחידה לא מול S Kihei Rd / לא ליד ברים · מעלית/קומה (גב+מזוודות) · עמלות חובה מחוץ ל-Airbnb (resort/parking) – לשאול בכתב · מסים ~18% (TAT 11%+Maui 3%+GET) · דמי ניקיון ל-3 לילות · מספר רישיון TAT/GET במודעה · צ'ק-אין עצמי · late checkout א' · חניה · "oceanfront" יכול להיות סלעי.
 - שיעור גלישה: Kalama/Cove, קבוצתי 2 ש' ~$98–131 (Maui Wave Riders $105), בבוקר; חלק בלי ימי א'. ⚠️ גב.
+- 🏠 מועמדת (1.12): Airbnb 19764159 "Clean & Stylish Condo in heart of Kihei" – כנראה **Kihei Kai Nani** (2495 S Kihei Rd, מול Kamaole II; מתחם hotel-zoned לפי מארחים; דלפק צ'ק-אין, בריכה גדולה, גריל, כביסה במטבעות). 1BR, queen + ספה נפתחת full, AC רק בסלון, קומה 2 (גינה), חניה חינם, אין resort fee, ציוד חוף. 4.87 (358), $664 סה"כ ל-3–6.12 (לבדוק אם כולל מסים). מספרי רישום במודעה.
