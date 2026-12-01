@@ -89,5 +89,5 @@
 - 2️⃣ Kalama Park / The Cove – הכי טוב לגלישה (שיעורים יוצאים מה-Cove ברגל), Kihei Kalama Village/Kihei Caffe/פוד טראקים/Azeka בהליכה. מינוס: חוף סלעי מול Kalama (חול ב-Cove/Kam I), ברים ורעש.
 - 3️⃣ Kam III–Keawakapu (דרום) – שקט, חוף יפה; פחות אוכל זול בהליכה.
 - להימנע: צפון Kihei/Sugar Beach (רוח אחה"צ, אין מה ללכת), מעל Piʻilani Hwy, Maui Meadows.
-- דגשים: AC ביחידה הספציפית · יחידה לא מול S Kihei Rd / לא ליד ברים · מעלית/קומה (גב+מזוודות) · עמלות חובה מחוץ ל-Airbnb (resort/parking) – לשאול בכתב · מסים ~18% (TAT 11%+Maui 3%+GET) · דמי ניקיון ל-3 לילות · מספר רישיון TAT/GET במודעה · צ'ק-אין עצמי (מגיעים ~20:30 אחרי Haleakalā) · late checkout א' · חניה · "oceanfront" יכול להיות סלעי.
+- דגשים: AC ביחידה הספציפית · יחידה לא מול S Kihei Rd / לא ליד ברים · מעלית/קומה (גב+מזוודות) · עמלות חובה מחוץ ל-Airbnb (resort/parking) – לשאול בכתב · מסים ~18% (TAT 11%+Maui 3%+GET) · דמי ניקיון ל-3 לילות · מספר רישיון TAT/GET במודעה · צ'ק-אין עצמי · late checkout א' · חניה · "oceanfront" יכול להיות סלעי.
 - שיעור גלישה: Kalama/Cove, קבוצתי 2 ש' ~$98–131 (Maui Wave Riders $105), בבוקר; חלק בלי ימי א'. ⚠️ גב.
