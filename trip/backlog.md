@@ -83,3 +83,11 @@
 ## ארוחות ערב – Wailea/Kihei (29.11, לא אומת שעות/סטטוס)
 - Kihei (10–15 דק' מהמריוט): Nalu's South Shore Grill (Azeka, קז'ואל) · Coconut's Fish Cafe (Azeka, 1279 S Kihei Rd; ביקורת 1/2026 על מנות קטנות) · Three's Bar & Grill (ישיבה, פיוז'ן) · Foodland Kihei (פוקה/אוכל חם – זול).
 - Wailea מחוץ למלונות: Monkeypod Kitchen (Wailea Gateway, יקר יותר).
+
+## Airbnb Kihei 3–5.12 – אזורים ודגשים (1.12)
+- 1️⃣ Kamaole I–II (מרכז Kihei) – חופי החול הכי טובים, אוכל/קפה 10–20 דק' הליכה, שיעור גלישה 3 דק' נסיעה. מומלץ כללי.
+- 2️⃣ Kalama Park / The Cove – הכי טוב לגלישה (שיעורים יוצאים מה-Cove ברגל), Kihei Kalama Village/Kihei Caffe/פוד טראקים/Azeka בהליכה. מינוס: חוף סלעי מול Kalama (חול ב-Cove/Kam I), ברים ורעש.
+- 3️⃣ Kam III–Keawakapu (דרום) – שקט, חוף יפה; פחות אוכל זול בהליכה.
+- להימנע: צפון Kihei/Sugar Beach (רוח אחה"צ, אין מה ללכת), מעל Piʻilani Hwy, Maui Meadows.
+- דגשים: AC ביחידה הספציפית · יחידה לא מול S Kihei Rd / לא ליד ברים · מעלית/קומה (גב+מזוודות) · עמלות חובה מחוץ ל-Airbnb (resort/parking) – לשאול בכתב · מסים ~18% (TAT 11%+Maui 3%+GET) · דמי ניקיון ל-3 לילות · מספר רישיון TAT/GET במודעה · צ'ק-אין עצמי (מגיעים ~20:30 אחרי Haleakalā) · late checkout א' · חניה · "oceanfront" יכול להיות סלעי.
+- שיעור גלישה: Kalama/Cove, קבוצתי 2 ש' ~$98–131 (Maui Wave Riders $105), בבוקר; חלק בלי ימי א'. ⚠️ גב.
