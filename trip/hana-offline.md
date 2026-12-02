@@ -25,7 +25,8 @@ KĪPAHULU (Haleakalā NP) – $30 לרכב, שירותים במרכז המבקר
 ~15:15 Keʻanae Peninsula – גלים על לבה (לא להתקרב למים) + banana bread
 ~15:45 Keʻanae Arboretum – מייל 16.5, שביל סלול, אקליפטוס הקשת, חינם
 ~16:45 Twin Falls – מייל 2, אם עוד פתוח
-~18:30 Kihei
+🌅 לכוון להגיע ל-Paia לקראת השקיעה (~17:45): Hoʻokipa Lookout (צבים + גולשים) / ארוחת ערב ב-Paia
+~19:30 Kihei
 
 לחיפוש בגוגל מפס (לשמור מראש ברשימה):
 Wailua Falls Hana · Kipahulu Visitor Center · Pipiwai Trail · Kuloa Point Trail · Hana Farms · Coconut Glen's · Upper Waikani Falls · Wailua Valley State Wayside · Keanae Peninsula · Keanae Arboretum · Twin Falls Maui
