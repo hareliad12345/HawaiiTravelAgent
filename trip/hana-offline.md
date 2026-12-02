@@ -23,10 +23,13 @@ ROAD TO HĀNA – שישי 4.12 (אופליין)
 (12:55–13:15 | Hāmoa Beach – אופציונלי, 20 דק'. חוף סהר יפה; מדרגות תלולות למטה.)
 
 13:15–13:50 | Hāna Farms – צהריים, 35 דק'
-  דוכן חווה: אוכל, banana bread, פירות.
+  דוכן חווה: אוכל, banana bread, פירות טרופיים, לימונדה. פתוח 7 ימים.
+  חלופות ב-Hāna: Hana Harvest Cafe (ו' 9–17), Hana Paradise Farms Stand (ו' 8:30–20).
 
 14:00–14:20 | 🍦 Coconut Glen's (מייל 27.5) – 20 דק'
   גלידת קוקוס טבעונית בקליפת קוקוס. מזומן. (לבדוק שפתוח)
+  ליד: Nahiku Marketplace (מייל 28.8) – דוכני אוכל/קפה (לא אומת).
+🥥 לאורך הדרך: דוכני פירות/קוקוס בשיטת קופה פתוחה – לעצור כשרואים (מזומן קטן).
 
 14:45–14:55 | Upper Waikani Falls "Three Bears" (מייל 19.6) – 10 דק'
   3 מפלים לבריכה, רואים מהגשר. חניה מעטה.
@@ -34,16 +37,18 @@ ROAD TO HĀNA – שישי 4.12 (אופליין)
 15:00–15:10 | Wailua Valley State Wayside (מייל 18.8) – 10 דק'
   ~30 מדרגות לתצפית: עמק, שדות טארו, כפר Wailua, Keʻanae.
 
-15:15–15:35 | Keʻanae Peninsula – 20 דק'
-  סלעי לבה שחורים וגלים מתנפצים. לא להתקרב למים. banana bread (Aunty Sandy's).
+15:15–15:30 | 🍌 Aunty Sandy's (Keʻanae, נכנסים רק בשביל האוכל) – 15 דק'
+  banana bread המפורסם (~$14–16). פתוח 11:00–16:30, סגור ג'–ה' (לא אומת 2026).
+  (חלופה/תוספת: Halfway to Hana, מייל 17 – banana bread + shave ice; לא אומת)
 
 15:40–16:00 | Keʻanae Arboretum (מייל 16.5) – 20 דק'
   שביל סלול, אקליפטוס הקשת וצמחייה טרופית. חינם.
 
 ⏰ 16:00 | לצאת מ-Keʻanae (מאוחרים → לוותר על Twin Falls)
 
+16:30–16:40 | 🥭 Huelo Lookout (מייל 4) – דוכן פירות/שייקים + נוף לים (לא אומת)
 16:45–17:10 | Twin Falls (מייל 2) – 25 דק', אם פתוח
-  הליכה קצרה למפל ובריכה. אין זמן → לדלג.
+  הליכה קצרה למפל ובריכה + farm stand (שייקים, קוקוס). אין זמן → לדלג.
 
 17:30–18:15 | 🌅 Paia + Hoʻokipa Lookout – שקיעה ~17:45
   גולשים על הגלים (צפון 4–7 ft) + צבים על החול. לא להיכנס למים.
@@ -53,4 +58,4 @@ ROAD TO HĀNA – שישי 4.12 (אופליין)
 ~19:40 | Kihei
 
 לחיפוש בגוגל מפס (לשמור מראש ברשימה + להוריד מפה אופליין של מזרח מאווי):
-Wailua Falls Hana · Kipahulu Visitor Center · Pipiwai Trail · Kuloa Point Trail · Hamoa Beach · Hana Farms · Coconut Glen's · Upper Waikani Falls · Wailua Valley State Wayside · Keanae Peninsula · Keanae Arboretum · Twin Falls Maui · Hookipa Lookout
+Wailua Falls Hana · Kipahulu Visitor Center · Pipiwai Trail · Kuloa Point Trail · Hamoa Beach · Hana Farms · Coconut Glen's · Upper Waikani Falls · Wailua Valley State Wayside · Aunty Sandy's Banana Bread · Halfway to Hana · Nahiku Marketplace · Huelo Lookout · Keanae Arboretum · Twin Falls Maui · Hookipa Lookout
