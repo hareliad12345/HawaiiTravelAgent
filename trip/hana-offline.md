@@ -2,6 +2,9 @@ ROAD TO HĀNA – שישי 4.12 (אופליין)
 ⛽ דלק מלא לפני (Kihei/Kahului). אין קליטה רוב הדרך. מזומן. $30 כניסה לפארק.
 🎒 מים, אוכל, נעליים סגורות, דוחה יתושים, מעיל גשם. לא להשאיר כלום גלוי ברכב.
 🚦 גשרים חד-סטריים: לחכות לתורך, לאפשר למקומיים לעקוף. לא לעצור במקומות לא מסודרים.
+🍍☕🍌 לאורך היום: לקנות פירות טרופיים בדוכנים, לשתות קפה טוב, לאכול banana bread.
+  ☕ קפה: לפני היציאה – Kihei Caffe (ברגל מהדירה; נפתח מוקדם – לבדוק שעה) · ב-Hāna – Da Mean Bean (טריילר קפה, 5123 Hana Hwy) · בחזרה – Paia Bay Coffee (ליד Charley's) – שעות לא אומתו.
+  🍌 banana bread: Hāna Farms · Aunty Sandy's (Keʻanae) · Halfway to Hana.
 🌦️ NWS: ממטרים פזורים ~35–50%, רוח E 15 mph. בוץ ב-Pīpīwai.
 
 06:00 | יציאה מ-Kihei → Paia → Hāna Hwy (360), נוסעים ישר בלי עצירות (~2:45 ש')
@@ -32,8 +35,6 @@ ROAD TO HĀNA – שישי 4.12 (אופליין)
   ליד: Nahiku Marketplace (מייל 28.8) – דוכני אוכל/קפה (לא אומת).
 🥥 לאורך הדרך: דוכני פירות/קוקוס בשיטת קופה פתוחה – לעצור כשרואים (מזומן קטן).
 
-(14:35 | Puaʻa Kaʻa Wayside – מייל 22.5, מפל קטן + שירותים, אופציונלי)
-
 14:45–14:55 | Upper Waikani Falls "Three Bears" (מייל 19.6) – 10 דק'
   3 מפלים לבריכה, רואים מהגשר. חניה מעטה.
 
@@ -63,4 +64,4 @@ ROAD TO HĀNA – שישי 4.12 (אופליין)
 📄 PDF: trip/pdf/road-to-hana-4.12.pdf
 
 לחיפוש בגוגל מפס (לשמור מראש ברשימה + להוריד מפה אופליין של מזרח מאווי):
-Wailua Falls Hana · Kipahulu Visitor Center · Pipiwai Trail · Kuloa Point Trail · Hamoa Beach · Hana Farms · Coconut Glen's · Upper Waikani Falls · Wailua Valley State Wayside · Aunty Sandy's Banana Bread · Halfway to Hana · Nahiku Marketplace · Huelo Lookout · Keanae Arboretum · Twin Falls Maui · Hookipa Lookout
+Wailua Falls Hana · Kihei Caffe · Kipahulu Visitor Center · Pipiwai Trail · Kuloa Point Trail · Hamoa Beach · Hana Farms · Da Mean Bean Hana · Coconut Glen's · Upper Waikani Falls · Wailua Valley State Wayside · Aunty Sandy's Banana Bread · Halfway to Hana · Nahiku Marketplace · Huelo Lookout · Keanae Arboretum · Twin Falls Maui · Hookipa Lookout · Paia Bay Coffee
