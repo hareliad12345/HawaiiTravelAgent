@@ -57,6 +57,9 @@
 - **מחקר לא דחוף:** סוכן `researcher` (`.claude/agents/researcher.md`) – הסוכן הראשי מסנן ומנגיש.
 - Google Places API – אם הוגדר credential ל-places.googleapis.com.
 
+## Road to Hāna – סנכרון (חובה, בקשת המשתמש 2.12)
+- כל שינוי/בקשה שנוגעים ליום Road to Hāna → לעדכן **את שלושתם**: `trip/itinerary.md` (שורת ו' 4.12), `trip/hana-offline.md`, ו-`trip/pdf/road-to-hana-4.12.html` → להריץ `node tools/make_pdf.js trip/pdf/road-to-hana-4.12.html` → לשלוח את ה-PDF למשתמש (SendUserFile) → commit+push.
+
 ## עדכון זיכרון (חובה)
 - מה שהמשתמש כותב **דורס** את השמור. לעדכן מיד.
 - פידבק → `trip/feedback-log.md` (+ profile אם משנה העדפה). תוכנית → `itinerary.md`. רעיון → `backlog.md`. הזמנה → `bookings.md`. הקשר → `context/`.
