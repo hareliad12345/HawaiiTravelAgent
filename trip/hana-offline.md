@@ -1,33 +1,56 @@
 ROAD TO HĀNA – שישי 4.12 (אופליין)
-⛽ דלק מלא לפני (Kahului/Paia). אין קליטה רוב הדרך. מזומן.
-🎒 מים, אוכל, נעליים סגורות, דוחה יתושים, מעיל גשם, מגבת. לא להשאיר כלום גלוי ברכב.
+⛽ דלק מלא לפני (Kihei/Kahului). אין קליטה רוב הדרך. מזומן. $30 כניסה לפארק.
+🎒 מים, אוכל, נעליים סגורות, דוחה יתושים, מעיל גשם. לא להשאיר כלום גלוי ברכב.
+🌦️ NWS: ממטרים פזורים ~35–50%, רוח E 15 mph. בוץ ב-Pīpīwai.
 
-הלוך (בלי עצירות):
-06:00 יציאה מ-Kihei → Paia → Hāna Hwy (360) עד הסוף
-~08:45 Wailua Falls – מייל 45, רואים מהכביש, 10 דק'
+06:00 | יציאה מ-Kihei → Paia → Hāna Hwy (360), נוסעים ישר בלי עצירות (~2:45 ש')
 
-KĪPAHULU (Haleakalā NP) – $30 לרכב, שירותים במרכז המבקרים
-~09:00–12:30 Pīpīwai Trail – 6.4 ק"מ הלוך-חזור, 2.5–3 ש'
-  0.8 ק"מ: תצפית Makahiku (הקטע הכי תלול)
-  ~1 ק"מ: עץ באניאן · ~1.6 ק"מ: 2 גשרים
-  1.6–2.4 ק"מ: יער הבמבוק (boardwalk + מדרגות)
-  3.2 ק"מ: מעבר נחל על אבנים → Waimoku Falls (לא להתקרב למפל)
-  ⚠️ בוץ ושורשים; הירידה מ-Makahiku בחזור – לאט
-  קיצור לאמא: עד הבאניאן/הגשרים וחזרה (~שעה)
-+ Kūloa Point Loop – 0.8 ק"מ, בריכות ʻOheʻo (תצפית בלבד, אין שחייה)
+08:45–08:55 | Wailua Falls (מייל 45) – 10 דק'
+  מפל ~25 מ' ליד הכביש. חניה קטנה בשוליים. תמונה ולהמשיך.
 
-חזור (עם עצירות):
-~13:00 (Hāmoa Beach – אופציונלי, מדרגות תלולות לחוף)
-~13:15 Hāna Farms – צהריים / banana bread
-~14:00 Coconut Glen's – מייל 27.5, גלידת קוקוס, מזומן, 10:30–17:30
-~14:45 Upper Waikani Falls ("Three Bears") – מייל 19.6, מהגשר, 5–10 דק'
-~15:00 Wailua Valley State Wayside – מייל 18.8, ~30 מדרגות לתצפית
-~15:15 Keʻanae Peninsula – גלים על לבה (לא להתקרב למים) + banana bread
-~15:45 Keʻanae Arboretum – מייל 16.5, שביל סלול, אקליפטוס הקשת, חינם
-⏰ 16:00 לצאת מ-Keʻanae (מאוחר → לוותר על Twin Falls)
-~16:45 Twin Falls – מייל 2, אם עוד פתוח
-~17:30 🌅 Paia – שקיעה 17:45: Hoʻokipa Lookout (צבים + גולשים) / ארוחת ערב ב-Paia
-~19:30 Kihei
+09:00–12:15 | Kīpahulu – Pīpīwai Trail – ~3 ש'
+  6.4 ק"מ הלוך-חזור, ~200–270 מ' עלייה מצטברת. שירותים במרכז המבקרים.
+  0.8 ק"מ: תצפית Makahiku Falls (60 מ') – הקטע הכי תלול
+  ~1 ק"מ: עץ באניאן ענק · ~1.6 ק"מ: 2 גשרים מעל הנחל
+  1.6–2.4 ק"מ: יער הבמבוק (boardwalk + מדרגות אבן)
+  3.2 ק"מ: מעבר נחל על אבנים → Waimoku Falls (120 מ', קיר סלע ירוק). לא להתקרב.
+  ⚠️ בוץ ושורשים; הירידה מ-Makahiku בחזור – לאט.
+  קיצור לאמא: עד הבאניאן/גשרים וחזרה (~שעה).
 
-לחיפוש בגוגל מפס (לשמור מראש ברשימה):
-Wailua Falls Hana · Kipahulu Visitor Center · Pipiwai Trail · Kuloa Point Trail · Hana Farms · Coconut Glen's · Upper Waikani Falls · Wailua Valley State Wayside · Keanae Peninsula · Keanae Arboretum · Twin Falls Maui
+12:15–12:45 | Kūloa Point Loop – 30 דק'
+  0.8 ק"מ, כמעט שטוח. בריכות ʻOheʻo – מפלים קטנים לים. תצפית בלבד, אין שחייה.
+
+(12:55–13:15 | Hāmoa Beach – אופציונלי, 20 דק'. חוף סהר יפה; מדרגות תלולות למטה.)
+
+13:15–13:50 | Hāna Farms – צהריים, 35 דק'
+  דוכן חווה: אוכל, banana bread, פירות.
+
+14:00–14:20 | 🍦 Coconut Glen's (מייל 27.5) – 20 דק'
+  גלידת קוקוס טבעונית בקליפת קוקוס. מזומן. (לבדוק שפתוח)
+
+14:45–14:55 | Upper Waikani Falls "Three Bears" (מייל 19.6) – 10 דק'
+  3 מפלים לבריכה, רואים מהגשר. חניה מעטה.
+
+15:00–15:10 | Wailua Valley State Wayside (מייל 18.8) – 10 דק'
+  ~30 מדרגות לתצפית: עמק, שדות טארו, כפר Wailua, Keʻanae.
+
+15:15–15:35 | Keʻanae Peninsula – 20 דק'
+  סלעי לבה שחורים וגלים מתנפצים. לא להתקרב למים. banana bread (Aunty Sandy's).
+
+15:40–16:00 | Keʻanae Arboretum (מייל 16.5) – 20 דק'
+  שביל סלול, אקליפטוס הקשת וצמחייה טרופית. חינם.
+
+⏰ 16:00 | לצאת מ-Keʻanae (מאוחרים → לוותר על Twin Falls)
+
+16:45–17:10 | Twin Falls (מייל 2) – 25 דק', אם פתוח
+  הליכה קצרה למפל ובריכה. אין זמן → לדלג.
+
+17:30–18:15 | 🌅 Paia + Hoʻokipa Lookout – שקיעה ~17:45
+  גולשים על הגלים (צפון 4–7 ft) + צבים על החול. לא להיכנס למים.
+
+18:15–19:00 | ארוחת ערב ב-Paia
+
+~19:40 | Kihei
+
+לחיפוש בגוגל מפס (לשמור מראש ברשימה + להוריד מפה אופליין של מזרח מאווי):
+Wailua Falls Hana · Kipahulu Visitor Center · Pipiwai Trail · Kuloa Point Trail · Hamoa Beach · Hana Farms · Coconut Glen's · Upper Waikani Falls · Wailua Valley State Wayside · Keanae Peninsula · Keanae Arboretum · Twin Falls Maui · Hookipa Lookout
