@@ -24,6 +24,7 @@ KĪPAHULU (Haleakalā NP) – $30 לרכב, שירותים במרכז המבקר
 ~15:00 Wailua Valley State Wayside – מייל 18.8, ~30 מדרגות לתצפית
 ~15:15 Keʻanae Peninsula – גלים על לבה (לא להתקרב למים) + banana bread
 ~15:45 Keʻanae Arboretum – מייל 16.5, שביל סלול, אקליפטוס הקשת, חינם
+⏰ 16:00 לצאת מ-Keʻanae (מאוחר → לוותר על Twin Falls)
 ~16:45 Twin Falls – מייל 2, אם עוד פתוח
 ~17:30 🌅 Paia – שקיעה 17:45: Hoʻokipa Lookout (צבים + גולשים) / ארוחת ערב ב-Paia
 ~19:30 Kihei
