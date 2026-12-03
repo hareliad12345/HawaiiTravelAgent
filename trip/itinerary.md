@@ -75,6 +75,8 @@
   - (Dragon's Teeth, Kapalua – תצורות לבה ליד החוף; דומה לחופי לבה ב-BI – אופציונלי.)
   - 🐢 **Napili Bay / Kapalua Bay** – לבחור אחד ולהישאר כמה שעות (שנורקל אם הגלים ירדו; אחרת רק חוף). 🅿️ Napili: חניה בתשלום ~$30–34/יום (לפי סקירה) → לחפש חינם ברחוב ליד **Napili Place / Hui Drive** ולהמשיך ברגל (רק במקומות מותרים).
   - אופציה: **Kāʻanapali + Whalers Village** – טיילת חוף, לפעמים פעילויות תרבות חינם; **Black Rock** לשנורקל (תלוי גלים).
+  - 🌳 **Lahaina (בדרך חזרה, ~15:30–17:45)**: Front Street נפתח לרכבים 1.8.2026 (Pāpalaua–Shaw); Banyan Court Park עדיין מגודר – צפייה בעץ מהשוליים בלבד (לפי בלוגים, לא אומת מול המחוז). פתוחים (לפי מדריך, לבדוק בגוגל): Sale Pepe, Aloha Mixed Plate, Star Noodle, Mala Ocean Tavern, Honu; בדרך: Leoda's (Olowalu), תצפית לווייתנים McGregor/Papawai Point. אופציה: שקיעה בנמל Lahaina ~17:44.
+  - ☕ בוקר/צהריים בצפון: The Coffee Store (Napili Plaza), The Gazebo (פנקייק; תורים עד שעה, להגיע ~7:00), Honolua Store (Kapalua). 🚶 Kapalua Coastal Trail (Kapalua Bay → Oneloa → Dragon's Teeth, קל). ❌ Olivine Pools (ירידה תלולה + סוול).
   - ❌ Napili Farmers Market (מאכזב לפי הסקירה), Old Lāhainā Lūʻau (לא רוצים לואו).
   - (🔭 Hyatt Tour of the Stars – אופציה; ~45 דק' חזרה ל-Kihei.)
 - **א' 6.12** (טיסה 20:00, בשדה 17:30): בוקר – 🚤 **Molokini** בקטמרן (יציאה מ-Māʻalaea/Kihei ~7:00, חזרה ~12:00; לא רפסודה – גב) → Paia + **Hoʻokipa** → OGG.
