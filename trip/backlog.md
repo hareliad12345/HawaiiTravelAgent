@@ -123,3 +123,9 @@
 - 🌅 Gather on Maui (100 Wailea Golf Club Dr) – נוף שקיעה בלי ריזורט; 4.5–4.7 (OpenTable/Yelp), $31–50 לאדם; אוכל לא עקבי לפי חלק מהביקורות.
 - 🍔 Nalu's South Shore Grill (Kihei) – ביס מהיר.
 - West: "The pineapple Plantation" (כנראה Plantation House, Kapalua – לא ודאי), Leilani's on the Beach (Whalers Village), Duke's (Honua Kai) – "לחנות ב-Whalers".
+
+## שנורקל ברמת Two Step – הערכה (3.12)
+- ים סוף/סיני – אין במאווי (מגוון אלמוגים נמוך בהרבה). הכי קרוב בראות: Molokini (סירה, א' 6.12).
+- ⭐ Ahihi-Kinau NAR (~25 דק' מ-Kihei): השונית הטובה בדרום; לבה + אלמוגים; $10/רכב (כרטיס, לא Amex), 5:30–19:30; חניה קטנה – להגיע ~7:00; כניסה משמאל ליד שלט הדג; עם גלים ישירים – לא. מועמד ל-ש' 5.12 בבוקר.
+- Maluaka (Turtle Town) – צבים; Black Rock / Kapalua / Honolua – טובים אבל צפון/מערב חשופים לסוול (ה'–ש').
+- Kihei (Kam I–III, Cove, Keawakapu) – בינוני: בעיקר חול, סלעים בקצוות, צבים לפעמים. לא ברמת Two Step.
