@@ -115,3 +115,11 @@
 - **FOND (Napili Plaza)** – עוגת גבינה באסקית; מתאים לש' 5.12 במערב. שעות/take-away – לא אומת.
 - Stillwell's (Wailuku) – ליליקוי צ'יזקייק; ביקורות ישנות.
 - אין במאווי מקום מוכח ברמת Emily's – ציפייה מתונה.
+
+## המלצות המארחת (Kihei Villa, 3.12)
+- 🍰 Mango Cheesecake – Sugar Beach Bake Shop (61 S Kihei Rd; ~6:00–16:00, נגמר → סוגרים; להזמין יום קודם / להגיע מוקדם).
+- 🥗 Hawaiian Moons Natural Foods (2411 S Kihei Rd, מול Kam I) – אורגני, take-out, אסאי; "עוגת גבינה אורגנית" לפי המארחת (לא נמצא אישור ברשת).
+- 🍋 Wow Wow Hawaiian Lemonade (1279 S Kihei Rd, Azeka) – אסאי ~$15; 8:00–16:00; ייתכן סגור בה' (מקורות סותרים).
+- 🌅 Gather on Maui (100 Wailea Golf Club Dr) – נוף שקיעה בלי ריזורט; 4.5–4.7 (OpenTable/Yelp), $31–50 לאדם; אוכל לא עקבי לפי חלק מהביקורות.
+- 🍔 Nalu's South Shore Grill (Kihei) – ביס מהיר.
+- West: "The pineapple Plantation" (כנראה Plantation House, Kapalua – לא ודאי), Leilani's on the Beach (Whalers Village), Duke's (Honua Kai) – "לחנות ב-Whalers".
