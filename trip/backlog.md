@@ -134,3 +134,4 @@
 - אסאי/חטיף: Aa Roots (Napili Plaza; Yelp 4.6/499, TA 4.8 נוב' 2026); Island Vintage Coffee (Whalers Village; 4.3/1.1k); The Coffee Store (Napili Plaza).
 - עוגת גבינה: אין מקום ייעודי במערב. Island Cream Co. (Lahaina Gateway, 4.8/2k – גלידה, כנראה טעם lilikoi cheesecake); Monkeypod (strawberry cheesecake "טוב"); Hula Grill (מעורב). העוגה הטובה – Sugar Beach Bake Shop ב-Kihei.
 - ערב: Monkeypod (Whalers, 4.1/3.8k Yelp, ביניים); Duke's Beach House (TA 4.3/~6.5k, OpenTable 4.7, יקר, שקיעה); Leilani's (Whalers, חוף); Hula Grill. יוקרה: Merriman's, Plantation House.
+- 🅿️ Kapalua Bay public lot: ~$29/יום לא-תושבים (מדריכים 2026); Kapalua Tennis Club ~$10 (ישן); חינם ברחוב סביב Napili Bay; D.T. Fleming Beach Park – כנראה חינם (לא אומת).
