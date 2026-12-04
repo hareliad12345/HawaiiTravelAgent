@@ -129,3 +129,8 @@
 - ⭐ Ahihi-Kinau NAR (~25 דק' מ-Kihei): השונית הטובה בדרום; לבה + אלמוגים; $10/רכב (כרטיס, לא Amex), 5:30–19:30; חניה קטנה – להגיע ~7:00; כניסה משמאל ליד שלט הדג; עם גלים ישירים – לא. מועמד ל-ש' 5.12 בבוקר.
 - Maluaka (Turtle Town) – צבים; Black Rock / Kapalua / Honolua – טובים אבל צפון/מערב חשופים לסוול (ה'–ש').
 - Kihei (Kam I–III, Cove, Keawakapu) – בינוני: בעיקר חול, סלעים בקצוות, צבים לפעמים. לא ברמת Two Step.
+
+## West Maui אוכל (נבדק 3.12 אחה"צ; FOND סגור לפי המשתמש)
+- אסאי/חטיף: Aa Roots (Napili Plaza; Yelp 4.6/499, TA 4.8 נוב' 2026); Island Vintage Coffee (Whalers Village; 4.3/1.1k); The Coffee Store (Napili Plaza).
+- עוגת גבינה: אין מקום ייעודי במערב. Island Cream Co. (Lahaina Gateway, 4.8/2k – גלידה, כנראה טעם lilikoi cheesecake); Monkeypod (strawberry cheesecake "טוב"); Hula Grill (מעורב). העוגה הטובה – Sugar Beach Bake Shop ב-Kihei.
+- ערב: Monkeypod (Whalers, 4.1/3.8k Yelp, ביניים); Duke's Beach House (TA 4.3/~6.5k, OpenTable 4.7, יקר, שקיעה); Leilani's (Whalers, חוף); Hula Grill. יוקרה: Merriman's, Plantation House.
