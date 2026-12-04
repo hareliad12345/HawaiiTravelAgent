@@ -135,3 +135,8 @@
 - עוגת גבינה: אין מקום ייעודי במערב. Island Cream Co. (Lahaina Gateway, 4.8/2k – גלידה, כנראה טעם lilikoi cheesecake); Monkeypod (strawberry cheesecake "טוב"); Hula Grill (מעורב). העוגה הטובה – Sugar Beach Bake Shop ב-Kihei.
 - ערב: Monkeypod (Whalers, 4.1/3.8k Yelp, ביניים); Duke's Beach House (TA 4.3/~6.5k, OpenTable 4.7, יקר, שקיעה); Leilani's (Whalers, חוף); Hula Grill. יוקרה: Merriman's, Plantation House.
 - 🅿️ Kapalua Bay public lot: ~$29/יום לא-תושבים (מדריכים 2026); Kapalua Tennis Club ~$10 (ישן); חינם ברחוב סביב Napili Bay; D.T. Fleming Beach Park – כנראה חינם (לא אומת).
+
+## 🍔 אוכל – 3.12
+- Whalers Village (Kāʻanapali): Leilani's on the Beach – Beachside Cheeseburger ~$23, Fish Tacos $27–29; Hula Grill זול יותר. ההעדפה: שניצל-צ'יפס / המבורגר / טאקו דג עם אבוקדו, לא יקר.
+- Da Nani Pirates (Maui Food Trucks of Kihei, 1 Piikea Ave) – הזמינו המבורגר 3.12 (Google ~4.5, ~300). ביקורות: הדגים/טאקו הכי מוערכים. (פידבק על ההמבורגר – לשאול.)
+- Kihei Food Oasis (South Maui Gardens) – מתוכנן לש' 5.12 ("בסופ"ש"). לא נמצא אירוע/מוזיקה ל-4–6.12; שוק שבועי בה' 9–13.
