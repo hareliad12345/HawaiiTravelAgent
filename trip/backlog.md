@@ -150,3 +150,8 @@
 - Da Kitchen (1215 S Kihei Rd) – צ'יקן קאטסו, עממי; ב'–ש' עד ~20:00.
 - Pita Paradise (Wailea Gateway) – פיתה עוף טריאקי, 11–21, 4.5 (~800 OpenTable).
 - Monkeypod (Wailea) – 16–22. Matteo's Osteria – ג'–ש' 16:45–20:30, יקר ($26–62).
+
+## 🛍️ קניות/מתנות (שאלה 5.12)
+- אין במאווי אאוטלט ברמת Woodbury. Outlets of Maui (Lahaina) נשרף 2023 → במקומו ʻUlu o Lele Marketplace (נפתח 11/2026, 17 חנויות מקומיות – מתנות, לא אאוטלט).
+- **Kahului (5 דק' מ-OGG):** TJ Maxx – Maui Mall Village, 153 E Kamehameha Ave (~9:30–21:30) · Ross Dress for Less (Maui Marketplace, Dairy Rd – לא אומת) · Queen Kaʻahumanu Center (קניון) · Hi-Tech Surf Sports (גלישה/UV – לא אומת).
+- אאוטלט אמיתי בהוואי: Waikele Premium Outlets – אואהו בלבד.
