@@ -140,3 +140,13 @@
 - Whalers Village (Kāʻanapali): Leilani's on the Beach – Beachside Cheeseburger ~$23, Fish Tacos $27–29; Hula Grill זול יותר. ההעדפה: שניצל-צ'יפס / המבורגר / טאקו דג עם אבוקדו, לא יקר.
 - Da Nani Pirates (Maui Food Trucks of Kihei, 1 Piikea Ave) – הזמינו המבורגר 3.12 (Google ~4.5, ~300). ביקורות: הדגים/טאקו הכי מוערכים. (פידבק על ההמבורגר – לשאול.)
 - Kihei Food Oasis (South Maui Gardens) – מתוכנן לש' 5.12 ("בסופ"ש"). לא נמצא אירוע/מוזיקה ל-4–6.12; שוק שבועי בה' 9–13.
+
+## 🏄 שיעור גלישה – ש' 5.12 (שאלה 4.12 ערב, סשן מאווי)
+- Kalama Park / The Cove (מול הדירה). קבוצתי 2 ש' ~$95–110 לאדם (Surf Shack Maui $98; כולל גלשן + לייקרה). סשנים 8–10 או 10–12.
+- השכרת גלשן אחרי: soft-top 2 ש' ~$40–47 (Action Sports, Greetwell; חלק "מנוסים בלבד"); Auntie Snorkel מ-$24.95. Surf Shack – מחיר השכרה לא נמצא, כתובת סותרת – להתקשר.
+- גלים דרומיים 0–2 ft (SRF 4.12 16:06); רוח מתחזקת מ-11:00 (משבים 38 mph) → 8–10 עדיף.
+
+## 🍽️ ארוחת ערב 4.12 – אופציות שנבדקו (לא אומת 2026)
+- Da Kitchen (1215 S Kihei Rd) – צ'יקן קאטסו, עממי; ב'–ש' עד ~20:00.
+- Pita Paradise (Wailea Gateway) – פיתה עוף טריאקי, 11–21, 4.5 (~800 OpenTable).
+- Monkeypod (Wailea) – 16–22. Matteo's Osteria – ג'–ש' 16:45–20:30, יקר ($26–62).
