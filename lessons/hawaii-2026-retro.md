@@ -10,6 +10,7 @@
 - Maui: שקיעה ב-Haleakalā, Waiheʻe Ridge, Hoʻokipa, Maluaka. (להשלים: Road to Hāna 4.12, West Maui 5.12, Molokini 6.12.)
 
 ## Lowlights / מה לא עבד
+- Da Kitchen (Kihei, 4.12) – אווירת דיינר אמריקאי, לא אהבנו. מעדיפים מסעדה עם אוכל איכותי, מקומי וטרי.
 - Akaka Falls (2.5/5) – $20 לסיבוב קצר ותצפית מרחוק.
 - Aloha Adventure Farms – נראה מלכודת תיירים ($84).
 - Ulua אחה"צ – עכור (שנורקל רק בבוקר).
