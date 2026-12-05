@@ -78,6 +78,7 @@
   - 🌊 **Nakalele Blowhole** – ירידה תלולה על סלע/עפר (⚠️ גב: אפשר רק תצפית מלמעלה); לא להתקרב לחור – מסוכן; סוול NW ה'–ו' – לבדוק גלים. 🚗 פריצות לרכבים חוזרות כאן – רכב ריק לגמרי.
   - **Honolua Bay lookout** – תצפית מהכביש; 🚗 פריצות לרכבים (גם בשבתות) – אחד ליד הרכב.
   - (Dragon's Teeth, Kapalua – תצורות לבה ליד החוף; דומה לחופי לבה ב-BI – אופציונלי.)
+  - ✅ **בוצע בפועל 5.12 (עודכן 13:40):** יציאה מ-Kihei 13:40 בלולאה Wailuku → Kahekili Hwy → Kahakuloa (~14:55) → Olivine Pools (תצפית בלבד, High Surf) → Nakalele (~15:50) → Honolua lookout (~16:40) → Kapalua/Napili לשקיעה 17:44 → חזרה דרך Lahaina, Kihei ~19:00. Napili Plaza נחתך מחוסר זמן.
   - 🐢 **Napili Bay / Kapalua Bay** – לבחור אחד ולהישאר כמה שעות (שנורקל אם הגלים ירדו; אחרת רק חוף). 🅿️ Napili: חניה בתשלום ~$30–34/יום (לפי סקירה) → לחפש חינם ברחוב ליד **Napili Place / Hui Drive** ולהמשיך ברגל (רק במקומות מותרים).
   - אופציה: **Kāʻanapali + Whalers Village** – טיילת חוף, לפעמים פעילויות תרבות חינם; **Black Rock** לשנורקל (תלוי גלים).
   - 🌳 **Lahaina (בדרך חזרה, ~15:30–17:45)**: Front Street נפתח לרכבים 1.8.2026 (Pāpalaua–Shaw); Banyan Court Park עדיין מגודר – צפייה בעץ מהשוליים בלבד (לפי בלוגים, לא אומת מול המחוז). פתוחים (לפי מדריך, לבדוק בגוגל): Sale Pepe, Aloha Mixed Plate, Star Noodle, Mala Ocean Tavern, Honu; בדרך: Leoda's (Olowalu), תצפית לווייתנים McGregor/Papawai Point. אופציה: שקיעה בנמל Lahaina ~17:44.
