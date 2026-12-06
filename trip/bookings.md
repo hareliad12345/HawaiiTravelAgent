@@ -1,7 +1,7 @@
 # הזמנות ולוגיסטיקה (מעודכן 26.11)
 
 ## קיים ✅
-טיסה KOA→OGG 30.11 ~8:00 (הוקדם 29.11) · טיסה הביתה 6.12 20:00 מ-OGG · לינות: Kona 24, Volcano 25–26, Hilo 27, Kona 29, Marriott Wailea 2–3.12 · רכב BI (SUV) · Mauna Kea sunset+stars 28.11 (מפגש 15:30).
+טיסה KOA→OGG 30.11 ~8:00 (הוקדם 29.11) · טיסה הביתה 6.12 20:30 (לדנבר) מ-OGG · לינות: Kona 24, Volcano 25–26, Hilo 27, Kona 29, Marriott Wailea 2–3.12 · רכב BI (SUV) · Mauna Kea sunset+stars 28.11 (מפגש 15:30).
 
 ## לסגור – לפי דחיפות
 | # | מה | הערות | סטטוס |
