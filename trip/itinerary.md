@@ -85,6 +85,7 @@
   - ☕ בוקר/צהריים בצפון: The Coffee Store (Napili Plaza), The Gazebo (פנקייק; תורים עד שעה, להגיע ~7:00), Honolua Store (Kapalua). 🚶 Kapalua Coastal Trail (Kapalua Bay → Oneloa → Dragon's Teeth, קל). ❌ Olivine Pools (ירידה תלולה + סוול).
   - ❌ Napili Farmers Market (מאכזב לפי הסקירה), Old Lāhainā Lūʻau (לא רוצים לואו).
   - (🔭 Hyatt Tour of the Stars – אופציה; ~45 דק' חזרה ל-Kihei.)
+- ⚠️ **6.12 (בדיקה 5.12 20:45):** Small Craft Advisory למים של מאווי (כולל Molokini/Māʻalaea) עד ג' 8.12 06:00 – רוח E 15–25 kt, ים 9–13 ft; Gale Watch בערוצים. Molokini – סביר ביטול/ים גבוה; לבדוק מול החברה בבוקר. מסוק – משבים 28 mph ב-7:00 → 41 מ-9:00.
 - **א' 6.12** (טיסה 20:00, בשדה 17:30): בוקר – 🚤 **Molokini** בקטמרן (יציאה מ-Māʻalaea/Kihei ~7:00, חזרה ~12:00; לא רפסודה – גב) → Paia + **Hoʻokipa** → OGG.
 - **הזדמנויות**: 🌊 Peʻahi (Jaws) / Hoʻokipa עם סוול NW ה'–ו'; 🍍 פירות בדוכנים בדרך ל-Hāna.
 - בוטל/נדחה: הליקופטר (3.5/5, לא חובה – אם רוצים, ש' או א' בבוקר); ʻĪao (3/5).
