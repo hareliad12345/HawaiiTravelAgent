@@ -7,8 +7,23 @@ description: Weather check for any trip recommendation or summit/beach/hike day 
 
 Answer in Hebrew. Short. Table first, then a 2–3 line interpretation, then options for the user to decide (not a decision for them).
 
+**Focus: Maui (from 30.11).** Big Island is irrelevant – don't pull or mention it unless asked (user, 3.12).
+
+## 0. Mandatory in EVERY weather check (user, 3.12: "גלים, רוח, שמש, עננות, משקעים + מה שרלוונטי")
+| Item | Source / note |
+|---|---|
+| 🌊 Surf by shore facing (N/W/S/E) for the relevant beach + advisories | `--surf` (SRF Maui) |
+| 💨 Wind + gusts + direction (trades E/NE vs Kona S/SW – Kona wind = choppy south shore) | grid |
+| ☀️ Sun: sunrise/sunset, sky cover %, UV (Hawaii UV ~10–11 midday, hat/sunscreen) | SRF + grid |
+| ☁️ Cloud cover (+ where: mountains vs coast; Haleakalā inversion) | grid |
+| 🌧️ Precip: PoP % + amounts; heavy rain upstream → brown water/murky snorkel 1–2 days, flash-flood risk at streams/waterfalls (Hāna, Pīpīwai, Twin Falls) | grid + ALERTS |
+| ⚠️ Active alerts (High Surf, Flash Flood, Wind Advisory) | ALERTS line (printed automatically) |
+| 🌊 Tides – for tide pools / shallow snorkel entries / Nakalele | SRF Kahului tides |
+| 🤿 Snorkel verdict: calm + clear morning window (usually before ~10:00 before trades build) | derived |
+
 ## 1. Pull data yourself (NWS – accessible)
-`python3 tools/nws.py <lat> <lon> [hours] [--surf]` → HST table: sky %, RH %, PoP %, temp °C, wind/gust mph + Surf Zone Forecast (Maui / Big Island).
+`python3 tools/nws.py <lat> <lon> [hours] [--surf]` → HST table: sky %, RH %, PoP %, temp °C, wind/gust mph + ALERTS + full SRF Maui section (surf, weather, winds, tides, sunrise/sunset). `--bi` adds Big Island (normally not needed).
+- **Do NOT truncate `--surf` output with `tail`/`head`** – read the whole "Maui-" section. (Lesson 2.12: `tail -40` cut Maui off and the agent wrongly reported "tool returned Big Island".) Use `head`/`awk` only on the hourly table part, or run `--surf` separately with hours=1.
 
 Saved points:
 | Place | lat, lon |
@@ -19,7 +34,11 @@ Saved points:
 | Wailea / Kihei | 20.69, -156.44 / 20.75, -156.45 |
 | Hāna / Kīpahulu | 20.76, -155.99 / 20.66, -156.04 |
 | Kapalua / Napili | 21.0, -156.66 |
-| Mauna Kea summit | 19.82, -155.47 |
+| Kīpahulu / Pīpīwai | 20.6618, -156.0446 |
+| Lahaina | 20.878, -156.68 |
+| Nakalele | 21.025, -156.59 |
+| Hoʻokipa / Paia | 20.93, -156.36 |
+| Maluaka / Mākena | 20.63, -156.44 |
 
 ## 2. Summit reading (Haleakalā 3,055 m / Mauna Kea 4,200 m)
 - Summit RH < ~20% + dewpoint below 0 → summit above the inversion → fog at summit unlikely. RH > ~70% at summit → fog/cloud at summit = main risk.

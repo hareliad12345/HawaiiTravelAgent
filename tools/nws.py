@@ -2,7 +2,8 @@
 """NWS point forecast for the Hawaii trip. Usage:
   python3 tools/nws.py <lat> <lon> [hours=36] [--surf]
 Prints a table in HST: sky cover %, RH %, PoP %, temp C, wind/gust mph.
---surf adds the latest NWS Surf Zone Forecast (SRFHFO) sections for Big Island + Maui.
+--surf adds the latest NWS Surf Zone Forecast (SRFHFO), full Maui section (surf by shore, weather, winds, tides, sunrise/sunset). --bi adds Big Island sections.
+Always prints active NWS alerts for the point (High Surf / Flash Flood / Wind Advisory etc.).
 Units: grid wind comes in km/h -> converted to mph. Temps shown in C (summit temps in grid run warm)."""
 import sys, json, urllib.request, datetime as dt
 UA = {"User-Agent": "trip-weather-tool"}
@@ -33,11 +34,17 @@ def main():
         ws, wg = f("windSpeed"), f("windGust")
         n = lambda x, w, fmt="0f", div=1: f"{x/div:>{w}.{fmt}}" if x is not None else " " * (w - 1) + "-"
         print(f"{(t-dt.timedelta(hours=10)).strftime('%a %d %H:00')}  {n(f('skyCover'),3)} {n(f('relativeHumidity'),3)} {n(f('probabilityOfPrecipitation'),3)} {n(f('temperature'),5,'1f')} {n(ws,5,'0f',1.609)} {n(wg,5,'0f',1.609)} {n(f('windDirection'),4)}")
+    try:
+        al = get(f"https://api.weather.gov/alerts/active?point={lat},{lon}")["features"]
+        print("\nALERTS: " + ("; ".join(f"{x['properties']['event']} until {x['properties'].get('ends') or x['properties'].get('expires')}" for x in al) if al else "none"))
+    except Exception as e:
+        print(f"\nALERTS: fetch failed ({e})")
     if "--surf" in sys.argv:
         pid = get("https://api.weather.gov/products/types/SRF/locations/HFO")["@graph"][0]["@id"]
         txt = get(pid)["productText"]
-        for key in ["\nMaui-", "\nBig Island Leeward-", "\nBig Island Windward"]:
+        keys = ["\nMaui-"] + (["\nBig Island Leeward-", "\nBig Island Windward"] if "--bi" in sys.argv else [])
+        for key in keys:
             i = txt.find(key)
-            if i >= 0: print("\n" + txt[i:i+1100].split("$$")[0])
+            if i >= 0: print("\n" + txt[i:].split("$$")[0])
 if __name__ == "__main__":
     main()

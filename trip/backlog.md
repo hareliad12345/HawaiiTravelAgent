@@ -95,3 +95,63 @@
 - 🏖️ חופי Kihei (1.12): Park Maui – חניה בתשלום לתיירים ($10/יום, אפליקציה) בחניונים של Kam I ו-III מ-15.7.2026; בסופ"ש/חגים עד 10:00 לתושבים בלבד. Kam II נפגע בסופת Kona low (מרץ 2026) – כביש+פארק נפתחו 11.8.2026, חלקים מגודרים. Kihei Villa (2135 S Kihei Rd) – Charley Young / Cove בהליכה.
 - 🏠 מועמדת 2 (1.12): Kihei Villa, 2135 S Kihei Rd (מול Cove Beach; Mark & Breezy). קומת קרקע, יחידת פינה בחזית – על הכביש הראשי (רעש?). Master עם queen מתכוונן (טוב לגב) + "studio"/ספה נפתחת – לברר. 2 מזגנים, מכונת כביסה+מייבש, חניה צמודה (10 צעדים, בלי מדרגות), ציוד חוף כולל שמשייה. צ'ק-אין 16:00. רישום במודעה. חסר: מחיר, דירוג.
 - 🥾 Pīpīwai (לפי מדריכים, NPS חסום מהסביבה): 6.4 ק"מ הלוך-חזור, ~200–270 מ' טיפוס מצטבר, 2.5–3 ש' כולל עצירות. 0.8 ק"מ ראשונים הכי תלולים (Makahiku) → באניאן → 2 גשרים → יער במבוק ~0.8 ק"מ (מדרגות אבן + קטעי boardwalk) → מעבר נחל על אבנים → תצפית Waimoku (אסור להתקרב/לשחות מתחת – נפילת סלעים). בוץ+שורשים; נעליים סגורות. $30 לרכב (הכרטיס מ-30.11 פג). NWS Kīpahulu ו' 4.12: ממטרים 50%.
+
+## Kihei ה'–א' (3–5.12) – רעיונות (מסקירה בפייסבוק 2.12 + בדיקה)
+**חופים:**
+- 🐢 Kamaole III – צבים בבקרים 7:00–8:00 ליד הסלעים (לפי הסקירה). Kam I/II – קפיצה לשחייה בוקר/שקיעה.
+- Keawakapu – רצועה ארוכה, שחייה, הליכה לאורך החוף, שנורקל בתנאים טובים.
+- 🐢 Maluaka (Makena) – "החוף האהוב" בסקירה: רחב, שקט, שירותים+מקלחת, שנורקל וצבים.
+- Big Beach (Makena) – יפה ומרשים, גלים חזקים – להליכה/תצפית, לא שחייה.
+- ❌ Pōʻolenalena – הסקירה לא ממליצה (גישה פחות נוחה).
+- 🚶 Wailea Beach Walk – טיילת לאורך חופים וגני ריזורטים; אחה"צ/לקראת שקיעה.
+**פוד טראקס (ערב ה' / ערב ש'):**
+- South Maui Gardens / Kihei Food Oasis (30 Alahele Pl, מול Kalama Park) – ~14–15 דוכנים בגן טרופי; שערים עד 20:00, ב'–ש'; שעות לפי דוכן (לא אומת 2026). southmauigardens.com/foodtrucks
+- Maui Food Trucks of Kihei / "Kihei Station" (Piikea Ave ליד Azeka) – פשוט יותר; mauifoodtrucks.net (לא אומת).
+**לינה:** הכותבים ישנו ב-Kamaole Sands (מול Kam III) והמליצו – חלופה שלישית ל-Kai Nani / Kihei Villa (היו דיווחים על עבודות בנייה – לבדוק).
+**Road to Hāna – לקחים מהסקירה:** לסיים קטעים מפותלים לפני חושך (Paia בשקיעה ✅); Wailua Valley Wayside = "התצפית שהכי קנתה אותנו"; גשרים חד-סטריים – לאפשר למקומיים לעבור; מפות אופליין, דלק, מים, אוכל.
+
+## 🍰 עוגת גבינה (בקשה 2.12, סשן מאווי)
+- **Sugar Beach Bake Shop (Kihei)** – המשתמש: "נבדוק את המקום הזה" (כנראה בקיהיי). 4.5 Yelp (~1,000), עוגת מנגו; קונדיטוריה מקומית, לא "ניו יורק". שעות/מלאי – לא אומת; להגיע מוקדם.
+- **FOND (Napili Plaza)** – עוגת גבינה באסקית; מתאים לש' 5.12 במערב. שעות/take-away – לא אומת.
+- Stillwell's (Wailuku) – ליליקוי צ'יזקייק; ביקורות ישנות.
+- אין במאווי מקום מוכח ברמת Emily's – ציפייה מתונה.
+
+## המלצות המארחת (Kihei Villa, 3.12)
+- 🍰 Mango Cheesecake – Sugar Beach Bake Shop (61 S Kihei Rd; ~6:00–16:00, נגמר → סוגרים; להזמין יום קודם / להגיע מוקדם).
+- 🥗 Hawaiian Moons Natural Foods (2411 S Kihei Rd, מול Kam I) – אורגני, take-out, אסאי; "עוגת גבינה אורגנית" לפי המארחת (לא נמצא אישור ברשת).
+- 🍋 Wow Wow Hawaiian Lemonade (1279 S Kihei Rd, Azeka) – אסאי ~$15; 8:00–16:00; ייתכן סגור בה' (מקורות סותרים).
+- 🌅 Gather on Maui (100 Wailea Golf Club Dr) – נוף שקיעה בלי ריזורט; 4.5–4.7 (OpenTable/Yelp), $31–50 לאדם; אוכל לא עקבי לפי חלק מהביקורות.
+- 🍔 Nalu's South Shore Grill (Kihei) – ביס מהיר.
+- West: "The pineapple Plantation" (כנראה Plantation House, Kapalua – לא ודאי), Leilani's on the Beach (Whalers Village), Duke's (Honua Kai) – "לחנות ב-Whalers".
+
+## שנורקל ברמת Two Step – הערכה (3.12)
+- ים סוף/סיני – אין במאווי (מגוון אלמוגים נמוך בהרבה). הכי קרוב בראות: Molokini (סירה, א' 6.12).
+- ⭐ Ahihi-Kinau NAR (~25 דק' מ-Kihei): השונית הטובה בדרום; לבה + אלמוגים; $10/רכב (כרטיס, לא Amex), 5:30–19:30; חניה קטנה – להגיע ~7:00; כניסה משמאל ליד שלט הדג; עם גלים ישירים – לא. מועמד ל-ש' 5.12 בבוקר.
+- Maluaka (Turtle Town) – צבים; Black Rock / Kapalua / Honolua – טובים אבל צפון/מערב חשופים לסוול (ה'–ש').
+- Kihei (Kam I–III, Cove, Keawakapu) – בינוני: בעיקר חול, סלעים בקצוות, צבים לפעמים. לא ברמת Two Step.
+
+## West Maui אוכל (נבדק 3.12 אחה"צ; FOND סגור לפי המשתמש)
+- אסאי/חטיף: Aa Roots (Napili Plaza; Yelp 4.6/499, TA 4.8 נוב' 2026); Island Vintage Coffee (Whalers Village; 4.3/1.1k); The Coffee Store (Napili Plaza).
+- עוגת גבינה: אין מקום ייעודי במערב. Island Cream Co. (Lahaina Gateway, 4.8/2k – גלידה, כנראה טעם lilikoi cheesecake); Monkeypod (strawberry cheesecake "טוב"); Hula Grill (מעורב). העוגה הטובה – Sugar Beach Bake Shop ב-Kihei.
+- ערב: Monkeypod (Whalers, 4.1/3.8k Yelp, ביניים); Duke's Beach House (TA 4.3/~6.5k, OpenTable 4.7, יקר, שקיעה); Leilani's (Whalers, חוף); Hula Grill. יוקרה: Merriman's, Plantation House.
+- 🅿️ Kapalua Bay public lot: ~$29/יום לא-תושבים (מדריכים 2026); Kapalua Tennis Club ~$10 (ישן); חינם ברחוב סביב Napili Bay; D.T. Fleming Beach Park – כנראה חינם (לא אומת).
+
+## 🍔 אוכל – 3.12
+- Whalers Village (Kāʻanapali): Leilani's on the Beach – Beachside Cheeseburger ~$23, Fish Tacos $27–29; Hula Grill זול יותר. ההעדפה: שניצל-צ'יפס / המבורגר / טאקו דג עם אבוקדו, לא יקר.
+- Da Nani Pirates (Maui Food Trucks of Kihei, 1 Piikea Ave) – הזמינו המבורגר 3.12 (Google ~4.5, ~300). ביקורות: הדגים/טאקו הכי מוערכים. (פידבק על ההמבורגר – לשאול.)
+- Kihei Food Oasis (South Maui Gardens) – מתוכנן לש' 5.12 ("בסופ"ש"). לא נמצא אירוע/מוזיקה ל-4–6.12; שוק שבועי בה' 9–13.
+
+## 🏄 שיעור גלישה – ש' 5.12 (שאלה 4.12 ערב, סשן מאווי)
+- Kalama Park / The Cove (מול הדירה). קבוצתי 2 ש' ~$95–110 לאדם (Surf Shack Maui $98; כולל גלשן + לייקרה). סשנים 8–10 או 10–12.
+- השכרת גלשן אחרי: soft-top 2 ש' ~$40–47 (Action Sports, Greetwell; חלק "מנוסים בלבד"); Auntie Snorkel מ-$24.95. Surf Shack – מחיר השכרה לא נמצא, כתובת סותרת – להתקשר.
+- גלים דרומיים 0–2 ft (SRF 4.12 16:06); רוח מתחזקת מ-11:00 (משבים 38 mph) → 8–10 עדיף.
+
+## 🍽️ ארוחת ערב 4.12 – אופציות שנבדקו (לא אומת 2026)
+- Da Kitchen (1215 S Kihei Rd) – צ'יקן קאטסו, עממי; ב'–ש' עד ~20:00.
+- Pita Paradise (Wailea Gateway) – פיתה עוף טריאקי, 11–21, 4.5 (~800 OpenTable).
+- Monkeypod (Wailea) – 16–22. Matteo's Osteria – ג'–ש' 16:45–20:30, יקר ($26–62).
+
+## 🛍️ קניות/מתנות (שאלה 5.12)
+- אין במאווי אאוטלט ברמת Woodbury. Outlets of Maui (Lahaina) נשרף 2023 → במקומו ʻUlu o Lele Marketplace (נפתח 11/2026, 17 חנויות מקומיות – מתנות, לא אאוטלט).
+- **Kahului (5 דק' מ-OGG):** TJ Maxx – Maui Mall Village, 153 E Kamehameha Ave (~9:30–21:30) · Ross Dress for Less (Maui Marketplace, Dairy Rd – לא אומת) · Queen Kaʻahumanu Center (קניון) · Hi-Tech Surf Sports (גלישה/UV – לא אומת).
+- אאוטלט אמיתי בהוואי: Waikele Premium Outlets – אואהו בלבד.
